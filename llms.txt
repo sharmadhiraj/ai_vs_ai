@@ -1,0 +1,35 @@
+# AI vs AI
+
+> Open source Flutter app where two AI models debate any topic in a left and right chat. Bring your own OpenAI-compatible endpoint and key. Runs on Android, iOS and the web, with optional speech from the device's text to speech.
+
+## When to use
+
+Use it to compare how two models argue the same topic side by side, or as a reference for client-side multi-agent orchestration in Flutter: turn-taking, role-conditioned history, streaming, retry, and speech pipelined with the next turn.
+
+Not for: a hosted service with a bundled key (you bring your own), on-device models, or moderated public debates.
+
+## Facts
+
+- Platforms: Android, iOS and web (Flutter, Dart SDK ^3.9.0). Live web demo: https://sharmadhiraj.github.io/ai_vs_ai/
+- Model: any OpenAI-compatible chat completions endpoint (base URL, key, model), set per side, so each side can be a different model. Presets: Groq, Gemini, OpenRouter, Ollama on a LAN
+- Backend: none. The key is kept in secure storage (browser storage on web) and sent only to the URL you enter
+- Without a key the app plays a scripted demo debate
+- Debate: Side A and Side B alternate, 8 turns per round, Continue adds a round. Replies are kept to 1 or 2 short sentences by the prompt and trimmed in code. A repetition check ends a debate that loops
+- Speech: the device's text to speech (flutter_tts), one voice per side when the device has two English voices, and the next turn starts after the current one is spoken
+- Prompt: `lib/features/debate/debate_prompts.dart`
+- Orchestration: `lib/features/debate/debate_controller.dart`, role-conditioned history in `debate_history.dart`
+- Tests: `flutter test` (logic, controller with scripted models, streaming client, 320 dp widget test)
+
+## Run
+
+```sh
+flutter pub get
+flutter run
+```
+
+Add an endpoint in the app (tune icon). To skip that in development: copy `env.example.json` to `env.json`, add a key and run `flutter run --dart-define-from-file=env.json`.
+
+## Links
+
+- Repository: https://github.com/sharmadhiraj/ai_vs_ai
+- Sibling project, a voice assistant on the same client code: https://github.com/sharmadhiraj/ask_ai
