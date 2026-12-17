@@ -6,6 +6,19 @@ Give two AIs a topic and watch them debate it in a left and right chat. Each sid
 also a quick way to compare how models argue. Replies stay short and plain by design. The device's text to speech can
 read the debate aloud. Runs on Android, iOS and the web, with no backend and no bundled key.
 
+## Why use it
+
+Two reasons, and both are simple.
+
+1. **To see how an AI defends the same thing, and the opposite thing.** Ask a model to argue for something, then ask
+   it to argue against. You find out how convincing it is on each side, where it gets weak, and whether it just
+   agrees with whatever it is given. Put two different models on the two sides and you also see which one argues better.
+2. **To explore the other side of a topic you care about.** It is easy to only hear the case you already agree with.
+   Here the other side is argued back at you, in short plain sentences, so you can read both and think for yourself.
+
+It is for curiosity and thinking, not for deciding who is right. The AIs argue the stance they are given, which is not
+always what they would say on their own.
+
 **[Try the web demo](https://sharmadhiraj.github.io/ai_vs_ai/)** (runs a scripted debate until you add your own endpoint).
 
 <p align="center"><img src="docs/demo.gif" alt="Demo: two models debating whether AI is good for jobs" width="300"></p>
@@ -123,3 +136,8 @@ backoff, and a 320 dp widget test.
 ## License
 
 MIT
+
+---
+
+Built by Dhiraj Sharma, a mobile developer now exploring AI. Let's connect on
+[LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/).
