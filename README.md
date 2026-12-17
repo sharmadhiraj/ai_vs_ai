@@ -19,7 +19,17 @@ Two reasons, and both are simple.
 It is for curiosity and thinking, not for deciding who is right. The AIs argue the stance they are given, which is not
 always what they would say on their own.
 
-**[Try the web demo](https://sharmadhiraj.github.io/ai_vs_ai/)** (runs a scripted debate until you add your own endpoint).
+## See it in action
+
+### In the browser
+
+**[Try the web demo](https://sharmadhiraj.github.io/ai_vs_ai/)**. It plays a scripted debate until you add your own
+endpoint in settings.
+
+### On a phone
+
+This is the Android app, recorded on a real phone with a live model: pick a topic, watch the two sides argue, and
+finish a round with Continue or New topic.
 
 <p align="center"><img src="docs/demo.gif" alt="Demo: two models debating whether AI is good for jobs" width="300"></p>
 
